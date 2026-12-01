@@ -31,8 +31,8 @@ export const SITE_CONFIG = {
    * Change `preferredAudioFileName` below if you place multiple files in `src/assets/audio/`
    * or if you use `public/audio/`.
    */
-  preferredAudioFileName: 'birthday-music.mp3',
-  defaultTrackTitle: 'Our Song',
+  preferredAudioFileName: 'aayiram-kannumai.mp3',
+  defaultTrackTitle: 'Aayiram Kannumai',
 };
 
 export const SEALED_COVER = {

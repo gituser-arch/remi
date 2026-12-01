@@ -108,7 +108,7 @@ export function useAudioPlayer(): AudioPlayerState {
 
     const audio = new Audio(trackUrl);
     audio.loop = true;
-    audio.preload = 'metadata';
+    audio.preload = 'auto';
     audio.volume = isMuted ? 0 : volume;
     audioRef.current = audio;
 
