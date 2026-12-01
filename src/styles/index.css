@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-parchment-blush: #F6DCE0;
+    --color-parchment-ivory: #FCF4F1;
+    --color-parchment-deep: #EED0D6;
+    --color-burgundy: #541626;
+    --color-burgundy-ink: #441320;
+    --color-ink-muted: #7C4B58;
+    --color-rose-dust: #C78291;
+    --color-champagne: #D9B996;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #E3C7CE;
+    color: var(--color-burgundy-ink);
+    overflow-x: clip;
+    min-height: 100dvh;
+  }
+}
+
+/* Typography Helpers */
+.font-serif-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-handwriting {
+  font-family: 'Caveat', cursive;
+}
+
+.font-calligraphy {
+  font-family: 'Great Vibes', cursive;
+}
+
+.font-sans-clean {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Textured Linen Tabletop Background */
+.tabletop-linen {
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(120, 62, 78, 0.03) 0px,
+      rgba(120, 62, 78, 0.03) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(120, 62, 78, 0.025) 0px,
+      rgba(120, 62, 78, 0.025) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+}
+
+/* Realistic Fine Cotton Paper Grain + Micro-Fibres */
+.parchment-grain {
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperNoise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0.22'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperNoise)' opacity='0.075'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg width='140' height='140' viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M14 22 Q20 19 26 24 M84 16 Q91 12 97 15 M48 74 Q56 69 63 73 M102 96 Q110 99 116 94 M20 112 Q28 107 34 111 M68 38 L75 43' stroke='%238d4c5c' stroke-opacity='0.055' stroke-width='0.65' fill='none'/%3E%3C/svg%3E");
+}
+
+/* Sealed Blush-Pink Stationery with Directional Candlelight */
+.parchment-sealed {
+  background-color: #F5D9DE;
+  background-image:
+    radial-gradient(ellipse at 26% 22%, rgba(255, 250, 249, 0.78) 0%, rgba(255, 245, 246, 0.22) 48%, transparent 78%),
+    radial-gradient(ellipse at 82% 85%, rgba(196, 134, 149, 0.35) 0%, transparent 65%),
+    linear-gradient(155deg, #FBECEF 0%, #F3D3D9 52%, #E8BFC7 100%);
+}
+
+/* Opened Warm Ivory-Pink Stationery Surface */
+.parchment-ivory {
+  background-color: #FCF5F2;
+  background-image:
+    radial-gradient(ellipse at 24% 18%, rgba(255, 254, 252, 0.92) 0%, rgba(251, 241, 238, 0.4) 55%, transparent 82%),
+    radial-gradient(ellipse at 85% 90%, rgba(226, 189, 194, 0.32) 0%, transparent 65%),
+    linear-gradient(170deg, #FDF8F6 0%, #FAF0EE 58%, #F4E1DF 100%);
+}
+
+/* Final Letter Deep Romantic Parchment */
+.parchment-finale {
+  background-color: #3E1220;
+  background-image:
+    radial-gradient(circle at 50% 38%, rgba(164, 62, 91, 0.48) 0%, rgba(76, 21, 38, 0.75) 58%, rgba(42, 10, 20, 0.96) 100%),
+    linear-gradient(165deg, #561A2D 0%, #3A101E 55%, #270913 100%);
+}
+
+/* Physical Paper Bevel & Shadow */
+.sheet-shadow {
+  box-shadow:
+    0 26px 65px rgba(66, 16, 30, 0.26),
+    0 10px 24px rgba(66, 16, 30, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    inset 0 -1px 0 rgba(164, 102, 118, 0.25),
+    inset 0 0 46px rgba(176, 118, 132, 0.16);
+}
+
+.sheet-shadow-dark {
+  box-shadow:
+    0 28px 70px rgba(18, 4, 9, 0.55),
+    0 8px 24px rgba(18, 4, 9, 0.35),
+    inset 0 0 60px rgba(242, 184, 198, 0.1);
+}
+
+/* Letterpress Debossed Typography */
+.letterpress-ink {
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.62),
+    0 -0.5px 0 rgba(56, 10, 22, 0.22);
+}
+
+/* Subtle Horizontal Fold Crease Inside Unfolded Letter */
+.paper-crease-line {
+  background: linear-gradient(
+    180deg,
+    rgba(130, 66, 82, 0.08) 0%,
+    rgba(255, 255, 255, 0.42) 50%,
+    rgba(130, 66, 82, 0.04) 100%
+  );
+}
+
+/* Ultra-Faint Ruled Fountain Pen Guide Lines */
+.ruled-stationery {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 35px,
+    rgba(176, 118, 132, 0.085) 35px,
+    rgba(176, 118, 132, 0.085) 36px
+  );
+}
+
+/* Candle flame flicker */
+@keyframes candleFlicker {
+  0%, 100% {
+    transform: translateX(-50%) scaleY(1) scaleX(1) rotate(-1.5deg);
+    opacity: 0.96;
+  }
+  30% {
+    transform: translateX(-50%) scaleY(1.06) scaleX(0.94) rotate(1.6deg);
+    opacity: 1;
+  }
+  60% {
+    transform: translateX(-50%) scaleY(0.95) scaleX(1.04) rotate(-0.8deg);
+    opacity: 0.92;
+  }
+}
+
+.animate-candle-flame {
+  animation: candleFlicker 2.3s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+@keyframes softPulseGlow {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.92;
+    transform: scale(1.08);
+  }
+}
+
+.animate-soft-glow {
+  animation: softPulseGlow 4s ease-in-out infinite;
+}
+
+/* Custom subtle stationery scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(164, 96, 114, 0.35);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-candle-flame,
+  .animate-soft-glow {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
