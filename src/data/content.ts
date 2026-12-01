@@ -169,7 +169,7 @@ export const PAGE_FEELINGS = {
 export const PAGE_FINALE = {
   eyebrow: 'Sheet V · Forever Yours',
   exactSentence:
-    'I wish to be yours, and yours alone, for the rest of your life.',
+    'I wish to be yours, and yours alone, for the rest of our lives.',
   greeting: 'Happy Birthday, my love.',
   closingLine1: 'With all my love,',
   closingLine2: 'Aadhi ❤️',
